@@ -1,0 +1,19 @@
+field,reports_or_calls,v1_exact_rules,v2_with_fuzzy_matching
+Blood vs. solid (lymphoma or solid tumor),800,0.995,0.995
+ICD-O-3 histology,800,0.995,0.995
+ICD-O-3 topography (site),800,0.95,0.98625
+Laterality,800,0.985,1.0
+pT,800,0.995,0.995
+pN,800,0.9975,0.9975
+pM,800,0.99875,0.99875
+ER (breast),220,0.9045454545454545,1.0
+PR (breast),220,0.9272727272727272,0.9818181818181818
+HER2 (breast),220,0.9545454545454546,0.9772727272727273
+EGFR (lung),160,0.95,0.975
+ALK (lung),160,0.94375,0.9875
+PD-L1 TPS (lung),160,0.89375,0.99375
+Mismatch repair (colon),120,0.9916666666666667,1.0
+KRAS (colon),120,0.975,0.9916666666666667
+Gleason score (prostate),100,0.96,1.0
+Grade Group (prostate),100,0.96,0.99
+Lymphoma IHC marker calls,1209,0.9611248966087675,0.9760132340777502

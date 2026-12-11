@@ -1,0 +1,9 @@
+truth,Adenocarcinoma,CLL/SLL,"Classic Hodgkin, nodular sclerosis",DLBCL,Ductal carcinoma,Follicular lymphoma,Lobular carcinoma,Not found,Squamous cell carcinoma
+Adenocarcinoma,310,0,0,0,0,0,0,1,0
+CLL/SLL,0,58,0,0,0,0,0,0,0
+"Classic Hodgkin, nodular sclerosis",0,0,49,0,0,0,0,0,0
+DLBCL,0,0,0,48,0,0,0,0,0
+Ductal carcinoma,0,0,0,0,167,0,0,2,0
+Follicular lymphoma,0,0,0,0,0,45,0,0,0
+Lobular carcinoma,0,0,0,0,0,0,51,0,0
+Squamous cell carcinoma,0,1,0,0,0,0,0,0,68
