@@ -1,0 +1,74 @@
+report_id,field,expected,extracted
+S0056,ICD-O-3 topography (site),C18.2,C18.9
+S0071,ICD-O-3 topography (site),C18.2,C18.9
+S0074,PR (breast),True,False
+S0075,Lymphoma IHC marker calls,CD15: True,CD15: None
+S0079,Blood vs. solid (lymphoma or solid tumor),Solid tumor,
+S0079,ICD-O-3 histology,8140,
+S0085,pT,T2,
+S0090,Blood vs. solid (lymphoma or solid tumor),Solid tumor,Lymphoma
+S0090,ICD-O-3 histology,8070,9823
+S0090,pT,T1b,
+S0090,pN,N0,
+S0090,EGFR (lung),False,
+S0090,ALK (lung),False,
+S0090,PD-L1 TPS (lung),1,
+S0114,Lymphoma IHC marker calls,cyclin: False,cyclin: None
+S0117,Lymphoma IHC marker calls,CD45: False,CD45: None
+S0138,Blood vs. solid (lymphoma or solid tumor),Solid tumor,
+S0138,ICD-O-3 histology,8500,
+S0165,pT,T1b,
+S0170,ICD-O-3 topography (site),C50.1,C50.9
+S0177,ICD-O-3 topography (site),C77.3,C77.9
+S0239,pM,M0,
+S0242,HER2 (breast),False,
+S0243,ICD-O-3 topography (site),C18.0,C18.9
+S0259,ICD-O-3 topography (site),C18.2,C18.9
+S0310,ICD-O-3 topography (site),C18.7,C18.9
+S0313,Lymphoma IHC marker calls,CD3: False,CD3: None
+S0329,Lymphoma IHC marker calls,CD5: False,CD5: True
+S0329,Lymphoma IHC marker calls,cyclin: False,cyclin: True
+S0349,PR (breast),True,False
+S0391,HER2 (breast),True,
+S0408,ALK (lung),False,
+S0416,HER2 (breast),False,
+S0425,Lymphoma IHC marker calls,cyclin: False,cyclin: None
+S0426,EGFR (lung),False,True
+S0444,HER2 (breast),True,False
+S0486,KRAS (colon),False,True
+S0505,Lymphoma IHC marker calls,CD10: True,CD10: None
+S0508,Lymphoma IHC marker calls,CD5: True,CD5: None
+S0513,Lymphoma IHC marker calls,PAX5: True,PAX5: None
+S0542,Lymphoma IHC marker calls,cyclin: False,cyclin: None
+S0549,Lymphoma IHC marker calls,CD20: True,CD20: None
+S0562,Lymphoma IHC marker calls,cyclin: False,cyclin: None
+S0574,EGFR (lung),False,
+S0581,PR (breast),False,True
+S0589,Lymphoma IHC marker calls,CD5: False,CD5: True
+S0589,Lymphoma IHC marker calls,cyclin: False,cyclin: True
+S0596,Lymphoma IHC marker calls,CD20: False,CD20: True
+S0596,Lymphoma IHC marker calls,CD45: False,CD45: True
+S0596,Lymphoma IHC marker calls,ALK: False,ALK: True
+S0608,PR (breast),True,False
+S0619,EGFR (lung),False,True
+S0625,ICD-O-3 topography (site),C77.0,C77.9
+S0625,Lymphoma IHC marker calls,BCL6: True,BCL6: None
+S0631,ICD-O-3 topography (site),C77.1,C77.9
+S0632,Lymphoma IHC marker calls,CD30: True,CD30: None
+S0632,Lymphoma IHC marker calls,CD15: True,CD15: None
+S0632,Lymphoma IHC marker calls,PAX5: True,PAX5: None
+S0632,Lymphoma IHC marker calls,CD20: False,CD20: None
+S0632,Lymphoma IHC marker calls,CD45: False,CD45: None
+S0632,Lymphoma IHC marker calls,ALK: False,ALK: None
+S0642,ICD-O-3 topography (site),C77.0,C77.9
+S0650,pT,T3,
+S0650,pN,N0,
+S0670,Blood vs. solid (lymphoma or solid tumor),Solid tumor,
+S0670,ICD-O-3 histology,8500,
+S0671,Lymphoma IHC marker calls,CD3: False,CD3: None
+S0705,ICD-O-3 topography (site),C18.2,C18.9
+S0735,Lymphoma IHC marker calls,CD5: False,CD5: None
+S0735,Lymphoma IHC marker calls,cyclin: False,cyclin: None
+S0740,Lymphoma IHC marker calls,CD20: True,CD20: None
+S0755,HER2 (breast),True,
+S0776,Grade Group (prostate),5,
